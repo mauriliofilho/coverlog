@@ -1,0 +1,26 @@
+{
+  "name": "coverlog",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=24.11"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @coverlog/api --filter @coverlog/web dev",
+    "dev:api": "pnpm --filter @coverlog/api dev",
+    "dev:web": "pnpm --filter @coverlog/web dev",
+    "dev:mobile": "pnpm --filter @coverlog/mobile start",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "db:up": "docker compose up -d db",
+    "db:migrate": "pnpm --filter @coverlog/api db:migrate",
+    "db:seed": "pnpm --filter @coverlog/api db:seed",
+    "ai:eval": "pnpm --filter @coverlog/api ai:eval"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "CoverLog",
+    "slug": "coverlog",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "coverlog",
+    "userInterfaceStyle": "light",
+    "web": { "output": "single", "bundler": "metro" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false },
+    "platforms": ["ios", "android", "web"]
+  }
+}

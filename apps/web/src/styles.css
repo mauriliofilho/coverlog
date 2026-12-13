@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-600: #1e5c8f;
+  --color-brand-700: #174973;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}

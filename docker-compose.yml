@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:18-alpine
+    container_name: coverlog-db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: coverlog
+      POSTGRES_PASSWORD: coverlog
+      POSTGRES_DB: coverlog
+    volumes:
+      # PostgreSQL 18+ images want the volume at /var/lib/postgresql
+      # (data then lives in a major-version subdirectory).
+      - coverlog-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U coverlog -d coverlog"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  coverlog-db:
