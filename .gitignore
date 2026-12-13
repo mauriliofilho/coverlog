@@ -5,10 +5,12 @@ coverage/
 .env.*
 !.env.example
 data/
+tmp/
 .expo/
 .expo-shared/
 *.tsbuildinfo
 .DS_Store
+.claude/settings.local.json
 .zcode/
 *.log
 apps/mobile/android/

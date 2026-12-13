@@ -59,7 +59,13 @@ packages/
 | `pnpm test`                             | all unit + integration tests (no API key needed) |
 | `pnpm typecheck`                        | TypeScript across the workspace                  |
 | `pnpm lint`                             | Biome check (use `pnpm lint:fix` to auto-fix)    |
+| `pnpm build`                            | production web build + mobile platform bundles   |
+| `pnpm run ci`                           | complete local PR check (requires PostgreSQL)    |
 | `pnpm db:up` / `db:migrate` / `db:seed` | database lifecycle                               |
+
+## Contributing
+
+Create a feature branch from `main`, then run `pnpm run ci` before opening a pull request. GitHub Actions runs the same checks with a disposable PostgreSQL service. See [CONTRIBUTING.md](CONTRIBUTING.md) for the setup and PR checklist.
 
 ## Notes
 

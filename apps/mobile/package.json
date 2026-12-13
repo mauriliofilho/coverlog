@@ -6,6 +6,7 @@
   "scripts": {
     "start": "expo start",
     "web": "expo start --web",
+    "build": "expo export --platform all --output-dir dist",
     "typecheck": "tsc --noEmit",
     "lint": "expo lint"
   },
