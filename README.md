@@ -72,3 +72,7 @@ Create a feature branch from `main`, then run `pnpm run ci` before opening a pul
 - Every record is scoped to a dealer — this is a multi-tenant system from the first line.
 - Documents stay on disk behind an authorized download endpoint; a completed service order without a document is flagged **proof missing**.
 - AI is opt-in per dealer, capped by monthly spend, and every call is logged with tokens and cost (Settings → AI).
+
+## License
+
+Copyright 2026 CoverLog contributors. Licensed under the [Apache License 2.0](LICENSE).
