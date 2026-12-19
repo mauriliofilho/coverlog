@@ -13,7 +13,6 @@ Verified: 30 API integration tests + 30 unit tests, workspace typecheck/lint, pr
 - E-mail/WhatsApp sending of the assistant's drafts (today: copy only).
 - S3 storage behind the existing `lib/storage.ts` interface.
 - Exponential backoff for AI provider 429 responses (model fallback already shipped).
-- pnpm CI script (`pnpm ci`): install, migrate, seed, test, typecheck, lint, build — plus a GitHub Actions workflow.
 
 ## v1.0 — product
 

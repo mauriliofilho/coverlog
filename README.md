@@ -59,10 +59,20 @@ packages/
 | `pnpm test`                             | all unit + integration tests (no API key needed) |
 | `pnpm typecheck`                        | TypeScript across the workspace                  |
 | `pnpm lint`                             | Biome check (use `pnpm lint:fix` to auto-fix)    |
+| `pnpm build`                            | production web build + mobile platform bundles   |
+| `pnpm run ci`                           | complete local PR check (requires PostgreSQL)    |
 | `pnpm db:up` / `db:migrate` / `db:seed` | database lifecycle                               |
+
+## Contributing
+
+Create a feature branch from `main`, then run `pnpm run ci` before opening a pull request. GitHub Actions runs the same checks with a disposable PostgreSQL service. See [CONTRIBUTING.md](CONTRIBUTING.md) for the setup and PR checklist.
 
 ## Notes
 
 - Every record is scoped to a dealer — this is a multi-tenant system from the first line.
 - Documents stay on disk behind an authorized download endpoint; a completed service order without a document is flagged **proof missing**.
 - AI is opt-in per dealer, capped by monthly spend, and every call is logged with tokens and cost (Settings → AI).
+
+## License
+
+Copyright 2026 CoverLog contributors. Licensed under the [Apache License 2.0](LICENSE).
